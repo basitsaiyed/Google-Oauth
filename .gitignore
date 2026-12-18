@@ -2,5 +2,6 @@ credentials.json
 *.log
 /vendor/
 .idea/
-config.bat
 node_modules
+.env
+.vscode/
